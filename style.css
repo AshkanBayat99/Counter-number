@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff;
+  height: 100vh;
+  text-align: center;
+  font-family: sans-serif;
+}
+h1 {
+  font-size: 70px;
+  font-weight: 500;
+}
+.value {
+  font-size: 96px;
+  font-weight: 500;
+}
+.btn1 {
+  width: 35px;
+  height: 35px;
+  background-color: #dc3545;
+  border-color: #dc3545;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.span-btn {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  width: 14px;
+  height: 17px;
+}
+.btn-center {
+  width: 67px;
+  height: 37px;
+  background-color: #5c636a;
+  border-color: #565e64;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+}
+.btn2 {
+  width: 35px;
+  height: 35px;
+  background-color: #198754;
+  border-color: #198754;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.btn1:hover {
+  background-color: #c62b3b;
+}
+.btn1:focus {
+  border: 3px lightcoral solid;
+}
+.btn-center:hover {
+  background-color: #565e65;
+}
+.btn-center:focus {
+  border: 3px lightgray solid;
+}
+.btn2:hover {
+  background-color: #126a41;
+}
+.btn2:focus {
+  border: 3px lightgreen solid;
+}
+.div-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 20px;
+  transition: all 0.5s ease-out;
+}
